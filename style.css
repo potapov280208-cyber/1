@@ -1,0 +1,14 @@
+body {
+margin: 0;
+font-family: Arial;
+background-image: url('background.jpg');
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+}
+
+top-bg {
+width: 800px;
+height: 400px;
+}
+
